@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CHANGE: Update title -->
+    <title>YOUR ARTICLE TITLE - Risk & Cybersecurity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">HOME</a>
+                <a href="../about.html" class="nav-link">ABOUT</a>
+                <a href="../events.html" class="nav-link">EVENTS AND PUBLICATIONS</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><span class="material-icons">rss_feed</span></a>
+                <a href="#" class="social-icon"><span class="material-icons">language</span></a>
+                <a href="#" class="social-icon"><span class="material-icons">grid_view</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Layout -->
+    <div class="main-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <h2 class="sidebar-title">ARTICLES</h2>
+            <div id="article-list"></div>
+        </aside>
+
+        <!-- Content Area -->
+        <main class="content-area">
+            <a href="../index.html" class="back-link">
+                <span class="material-icons">arrow_back</span>
+                Back to Articles
+            </a>
+            
+            <article class="article-content">
+                <!-- CHANGE: Update category -->
+                <div class="article-card-meta">
+                    <span class="category-badge">Cybersecurity</span>
+                    <!-- CHANGE: Update date and read time -->
+                    <span class="article-card-date">Jan 1, 2026 • 5 min read</span>
+                </div>
+                
+                <!-- CHANGE: Update title -->
+                <h1>Your Article Title Here</h1>
+                
+                <div class="article-content-meta">
+                    <span class="stat-item">
+                        <span class="material-icons">visibility</span>
+                        0
+                    </span>
+                    <span class="stat-item likes">
+                        <span class="material-icons">favorite</span>
+                        0
+                    </span>
+                </div>
+                
+                <!-- CHANGE: Write your article content below -->
+                <div class="article-body">
+                    <p>Your introduction paragraph goes here. This should hook the reader and explain what the article is about.</p>
+                    
+                    <h2>First Section Heading</h2>
+                    <p>Your content goes here. You can use various formatting:</p>
+                    
+                    <ul>
+                        <li>Bullet point one</li>
+                        <li>Bullet point two</li>
+                        <li>Bullet point three</li>
+                    </ul>
+                    
+                    <h2>Second Section Heading</h2>
+                    <p>More content here.</p>
+                    
+                    <blockquote>
+                        "This is how you add a quote or callout."
+                    </blockquote>
+                    
+                    <p>You can also add code:</p>
+                    <pre><code>const example = "code block";</code></pre>
+                    
+                    <h2>Conclusion</h2>
+                    <p>Your concluding thoughts go here.</p>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-text">© 2026 Risk & Cybersecurity Blog. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // CHANGE: Update this array when you add new articles to articles.js
+        // Also update the 'active' class for the current article slug
+        const ARTICLES = [
+            { id: 1, title: "Building a Resilient Security Operations Center", category: "Cybersecurity", date: "Jan 24, 2026", slug: "building-resilient-soc" },
+            { id: 2, title: "Risk Quantification: Moving Beyond Heat Maps", category: "Risk", date: "Jan 20, 2026", slug: "risk-quantification-beyond-heat-maps" },
+            { id: 3, title: "CISO Leadership: Technical Depth vs. Business Breadth", category: "Leadership", date: "Jan 15, 2026", slug: "ciso-leadership-technical-business" },
+            { id: 4, title: "Zero Trust Architecture: Beyond the Buzzword", category: "Technology", date: "Jan 10, 2026", slug: "zero-trust-beyond-buzzword" },
+            { id: 5, title: "Compliance as a Foundation, Not a Ceiling", category: "Governance", date: "Jan 5, 2026", slug: "compliance-foundation-not-ceiling" },
+            { id: 6, title: "Incident Response: Lessons from Real Breaches", category: "Cybersecurity", date: "Dec 28, 2025", slug: "incident-response-lessons-breaches" }
+        ];
+        
+        // CHANGE: Update 'your-article-slug' to match your article's slug
+        const currentSlug = 'your-article-slug';
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('article-list');
+            if (container) {
+                container.innerHTML = ARTICLES.map(article => `
+                    <a href="${article.slug}.html" class="article-list-item ${article.slug === currentSlug ? 'active' : ''}">
+                        <div class="article-list-meta">
+                            <span class="category-badge">${article.category}</span>
+                            <span class="article-list-date">${article.date}</span>
+                        </div>
+                        <div class="article-list-title">${article.title}</div>
+                    </a>
+                `).join('');
+            }
+        });
+    </script>
+</body>
+</html>

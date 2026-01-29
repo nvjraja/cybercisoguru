@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building a Resilient Security Operations Center - Risk & Cybersecurity</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Top Navigation -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">HOME</a>
+                <a href="../about.html" class="nav-link">ABOUT</a>
+                <a href="../events.html" class="nav-link">EVENTS AND PUBLICATIONS</a>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><span class="material-icons">rss_feed</span></a>
+                <a href="#" class="social-icon"><span class="material-icons">language</span></a>
+                <a href="#" class="social-icon"><span class="material-icons">grid_view</span></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Layout -->
+    <div class="main-container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar">
+            <h2 class="sidebar-title">ARTICLES</h2>
+            <div id="article-list"></div>
+        </aside>
+
+        <!-- Content Area -->
+        <main class="content-area">
+            <a href="../index.html" class="back-link">
+                <span class="material-icons">arrow_back</span>
+                Back to Articles
+            </a>
+            
+            <article class="article-content">
+                <div class="article-card-meta">
+                    <span class="category-badge">Cybersecurity</span>
+                    <span class="article-card-date">Jan 24, 2026 • 5 min read</span>
+                </div>
+                
+                <h1>Building a Resilient Security Operations Center</h1>
+                
+                <div class="article-content-meta">
+                    <span class="stat-item">
+                        <span class="material-icons">visibility</span>
+                        892
+                    </span>
+                    <span class="stat-item likes">
+                        <span class="material-icons">favorite</span>
+                        12
+                    </span>
+                </div>
+                
+                <div class="article-body">
+                    <p>Modern Security Operations Centers (SOCs) face an unprecedented challenge: the volume of security alerts continues to grow exponentially while skilled analysts remain scarce. Building a resilient SOC requires more than just technology—it demands a thoughtful approach to people, processes, and automation.</p>
+                    
+                    <h2>The Human Element</h2>
+                    <p>At the heart of every effective SOC are the analysts who investigate alerts, hunt for threats, and respond to incidents. Too often, organizations focus on tools while neglecting the people who use them.</p>
+                    
+                    <p>Key considerations for building your team:</p>
+                    <ul>
+                        <li><strong>Skill diversity</strong> — Combine specialists in different areas (network, endpoint, cloud) with generalists who can connect the dots</li>
+                        <li><strong>Career progression</strong> — Create clear paths from Tier 1 to senior analyst to prevent burnout and retain talent</li>
+                        <li><strong>Continuous learning</strong> — Dedicate time for training, certifications, and threat research</li>
+                    </ul>
+                    
+                    <h2>Automation Strategy</h2>
+                    <p>Automation is essential for handling alert volume, but it must be implemented thoughtfully. The goal isn't to replace analysts—it's to free them from repetitive tasks so they can focus on complex investigations.</p>
+                    
+                    <blockquote>
+                        "Automate the obvious so your team can investigate the interesting."
+                    </blockquote>
+                    
+                    <p>Start with high-confidence, low-risk automations:</p>
+                    <ul>
+                        <li>Enrichment of alerts with threat intelligence</li>
+                        <li>Correlation of related events</li>
+                        <li>Auto-closing known false positives</li>
+                        <li>Ticket creation and assignment</li>
+                    </ul>
+                    
+                    <h2>Metrics That Matter</h2>
+                    <p>Traditional SOC metrics like "alerts closed per analyst" can drive the wrong behaviors. Instead, focus on metrics that reflect actual security outcomes:</p>
+                    
+                    <ul>
+                        <li><strong>Mean Time to Detect (MTTD)</strong> — How quickly do you identify real threats?</li>
+                        <li><strong>Mean Time to Respond (MTTR)</strong> — How quickly do you contain confirmed incidents?</li>
+                        <li><strong>False Positive Rate</strong> — What percentage of alerts are noise?</li>
+                        <li><strong>Coverage</strong> — What percentage of your attack surface is monitored?</li>
+                    </ul>
+                    
+                    <h2>Building Resilience</h2>
+                    <p>A resilient SOC can maintain operations during staff turnover, technology failures, and major incidents. This requires:</p>
+                    
+                    <p><strong>Documentation</strong> — Runbooks, playbooks, and procedures that enable anyone to handle common scenarios.</p>
+                    
+                    <p><strong>Redundancy</strong> — Cross-training analysts, maintaining backup systems, and establishing relationships with external IR firms.</p>
+                    
+                    <p><strong>Regular testing</strong> — Tabletop exercises, purple team operations, and chaos engineering to identify weaknesses before attackers do.</p>
+                    
+                    <h2>Conclusion</h2>
+                    <p>Building a resilient SOC is a continuous journey, not a destination. The threat landscape evolves, technology changes, and your team grows. The organizations that succeed are those that invest in their people, automate intelligently, and measure what matters.</p>
+                    
+                    <p>Start where you are, use what you have, and improve continuously. Your future SOC depends on the decisions you make today.</p>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-text">© 2026 Risk & Cybersecurity Blog. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Inline articles for article pages (to avoid path issues)
+        const ARTICLES = [
+            { id: 1, title: "Building a Resilient Security Operations Center", category: "Cybersecurity", date: "Jan 24, 2026", slug: "building-resilient-soc" },
+            { id: 2, title: "Risk Quantification: Moving Beyond Heat Maps", category: "Risk", date: "Jan 20, 2026", slug: "risk-quantification-beyond-heat-maps" },
+            { id: 3, title: "CISO Leadership: Technical Depth vs. Business Breadth", category: "Leadership", date: "Jan 15, 2026", slug: "ciso-leadership-technical-business" },
+            { id: 4, title: "Zero Trust Architecture: Beyond the Buzzword", category: "Technology", date: "Jan 10, 2026", slug: "zero-trust-beyond-buzzword" },
+            { id: 5, title: "Compliance as a Foundation, Not a Ceiling", category: "Governance", date: "Jan 5, 2026", slug: "compliance-foundation-not-ceiling" },
+            { id: 6, title: "Incident Response: Lessons from Real Breaches", category: "Cybersecurity", date: "Dec 28, 2025", slug: "incident-response-lessons-breaches" }
+        ];
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.getElementById('article-list');
+            if (container) {
+                container.innerHTML = ARTICLES.map(article => `
+                    <a href="${article.slug}.html" class="article-list-item ${article.slug === 'building-resilient-soc' ? 'active' : ''}">
+                        <div class="article-list-meta">
+                            <span class="category-badge">${article.category}</span>
+                            <span class="article-list-date">${article.date}</span>
+                        </div>
+                        <div class="article-list-title">${article.title}</div>
+                    </a>
+                `).join('');
+            }
+        });
+    </script>
+</body>
+</html>
